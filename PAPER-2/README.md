@@ -114,11 +114,11 @@ Angajala, S. R. (2026). *UCAPS: Beyond Aggregate Metrics: A Multi-Perspective An
 **Resource type:** Preprint
 
 1. GitHub → Zenodo
-Your PAPER-2/README.md already contains the Zenodo DOI. Add this immediately below the citation section:
 Related Research Resources
 - Zenodo preprint: https://doi.org/10.5281/zenodo.24683638
 - UCAPS GitHub repository: https://github.com/rao1966/UCAPS
 - Paper 2 folder: https://github.com/rao1966/UCAPS/tree/main/PAPER-2
+
 ## Repository Structure
 
 ```text
