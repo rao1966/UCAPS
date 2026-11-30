@@ -114,10 +114,10 @@ Angajala, S. R. (2026). *UCAPS: Beyond Aggregate Metrics: A Multi-Perspective An
 ## Repository Structure
 
 ```text
-UCAPS/
+UCAPS
 ├── LICENSE
 ├── README.md
-└── PAPER-2/
+└── PAPER-2
     ├── README.md
     └── UCAPS - Beyond Aggregate Metrics_A Multi-Perspective Analysis of Attack-Family Detection Failures in Binary Network Intrusion Detection.pdf
 ```
