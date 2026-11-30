@@ -85,6 +85,18 @@ Title: *Universal Cyber Attack Prediction System (UCAPS): A Framework for Predic
 
 The paper presents the original conceptual framework, mathematical formulations, research hypotheses, evaluation criteria and research roadmap.
 
+**Paper 2 – Empirical Research Analysis**
+
+Title: *UCAPS: Beyond Aggregate Metrics: A Multi-Perspective Analysis of Attack-Family Detection Failures in Binary Network Intrusion Detection*
+
+- Publication: Zenodo Preprint
+- Version: 1.0.0
+- Publication date: 30 November 2026
+- DOI: [10.5281/zenodo.24683638](https://doi.org/10.5281/zenodo.24683638)
+- GitHub: [Paper 2 Repository Folder](https://github.com/rao1966/UCAPS/tree/main/PAPER-2)
+
+The paper presents a retrospective empirical analysis of attack-family detection failures using CICIDS2017, examining aggregate performance, family-specific detection, threshold selection, score reliability and feature-space diagnostics.
+
 ## 7. Research Status and Limitations
 
 At this stage:
