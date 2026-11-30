@@ -107,9 +107,12 @@ Network intrusion detection; CICIDS2017; binary classification; attack-family de
 
 **Suggested citation (preprint):**
 
-Angajala, S. R. (2026). *UCAPS: Beyond Aggregate Metrics: A Multi-Perspective Analysis of Attack-Family Detection Failures in Binary Network Intrusion Detection*. UCAPS Research Programme, Paper 2. GitHub repository.
+Angajala, S. R. (2026). *UCAPS: Beyond Aggregate Metrics: A Multi-Perspective Analysis of Attack-Family Detection Failures in Binary Network Intrusion Detection* (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24683638
 
 **DOI:** https://doi.org/10.5281/zenodo.24683638
+**Version:** 1.0.0
+**Resource type:** Preprint
+
 ## Repository Structure
 
 ```text
